@@ -2,7 +2,9 @@
   "name": "baileysgroupwebsite",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.22.0 <23" },
+  "engines": {
+    "node": ">=22.22.0 <23"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
@@ -12,5 +14,8 @@
   },
   "dependencies": {
     "astro": "^7.4.14"
+  },
+  "overrides": {
+    "domutils": "4.1.0"
   }
 }
